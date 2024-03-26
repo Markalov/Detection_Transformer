@@ -4,6 +4,6 @@ This is my own project to create a simple vision transformer for the purpose of 
 
 This will run on my local pc with 10700k + 2070 super
 
-Dataset to be defined
+Dataset will be KITTI: https://www.cvlibs.net/datasets/kitti/
 
 Task should be classification + detection
