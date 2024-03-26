@@ -6,4 +6,4 @@ This will run on my local pc with 10700k + 2070 super
 
 Dataset to be defined
 
-Task should be classification + detection.
+Task should be classification + detection
