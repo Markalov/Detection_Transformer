@@ -13,7 +13,7 @@
             ],
             "compilerPath": "C:/Program Files/mingw64/bin/g++.exe",
             "cStandard": "c17",
-            "cppStandard": "gnu++14",
+            "cppStandard": "gnu++17",
             "intelliSenseMode": "windows-gcc-x64",
             "mergeConfigurations": false,
             "browse": {
