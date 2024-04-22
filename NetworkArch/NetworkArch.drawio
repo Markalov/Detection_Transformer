@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net" modified="2024-04-16T20:11:33.975Z" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.0.0 Safari/537.36" version="24.2.5" etag="6r2SY8qgH40V5SjL_Dp7" type="device">
+  <diagram id="qXRFZC8kHivWQY4q27ti" name="Page-1">
+    <mxGraphModel dx="2257" dy="763" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="qETxjG3TixtUqibagtQg-4" value="Resnet50" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="-460" y="220" width="1180" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-5" target="qETxjG3TixtUqibagtQg-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-5" value="Convolution Layer" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-280" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-6" target="qETxjG3TixtUqibagtQg-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-6" value="Batch Normalization" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-120" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-8" value="Max Pooling" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="200" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-10" target="qETxjG3TixtUqibagtQg-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-10" value="Relu Activation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-21" value="1 bottle neckblock" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="-340" y="410" width="780" height="440" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-17" target="qETxjG3TixtUqibagtQg-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-17" value="Convolution Layer, 1x1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="465" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-18" value="Batch Normalization" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="465" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-19" target="qETxjG3TixtUqibagtQg-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="495" />
+              <mxPoint x="290" y="540" />
+              <mxPoint x="-190" y="540" />
+              <mxPoint x="-190" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-19" value="Relu Activation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="465" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-18" target="qETxjG3TixtUqibagtQg-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-24" target="qETxjG3TixtUqibagtQg-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-24" value="Convolution Layer, 3x3" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="555" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-25" target="qETxjG3TixtUqibagtQg-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-25" value="Batch Normalization" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="555" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-26" target="qETxjG3TixtUqibagtQg-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="585" />
+              <mxPoint x="290" y="635" />
+              <mxPoint x="-190" y="635" />
+              <mxPoint x="-190" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-26" value="Relu Activation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="555" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-38" target="qETxjG3TixtUqibagtQg-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-38" value="Convolution Layer, 1x1" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-40" target="qETxjG3TixtUqibagtQg-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-40" value="Batch Normalization" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-41" target="qETxjG3TixtUqibagtQg-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="680" />
+              <mxPoint x="290" y="720" />
+              <mxPoint x="-190" y="720" />
+              <mxPoint x="-190" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-41" value="Relu Activation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-43" target="qETxjG3TixtUqibagtQg-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-43" value="Residual Block (Add or concatenate)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-170" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-52" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-44" target="qETxjG3TixtUqibagtQg-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-44" value="Relu" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-51" value="Output" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="740" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="qETxjG3TixtUqibagtQg-53" target="qETxjG3TixtUqibagtQg-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="qETxjG3TixtUqibagtQg-53" value="Input" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-340" y="465" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
