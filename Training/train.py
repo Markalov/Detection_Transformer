@@ -95,17 +95,17 @@ for epoch in range(10):
         optimizer.step()
 
         # Log loss
-        writer.add_scalar('Loss/train', loss.item(), epoch * len(data_loader) + i)
+        #writer.add_scalar('Loss/train', loss.item(), epoch * len(data_loader) + i)
         
         # Optionally log model parameters and gradients
-        for name, param in detr.named_parameters():
-            writer.add_histogram(f'{name}/grads', param.grad, epoch)
-            writer.add_histogram(f'{name}/params', param, epoch)
+        #for name, param in detr.named_parameters():
+        #    writer.add_histogram(f'{name}/grads', param.grad, epoch)
+        #    writer.add_histogram(f'{name}/params', param, epoch)
 
         print(f"Epoch {epoch+1}, Loss: {loss.item()}")
-        writer.add_scalar('Loss/epoch', loss.item(), epoch)
+        #writer.add_scalar('Loss/epoch', loss.item(), epoch)
 
-writer.close()
+#writer.close()
 
 
 # save the trained weights
