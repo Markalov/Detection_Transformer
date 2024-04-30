@@ -1,0 +1,10 @@
+{
+    "python.analysis.extraPaths": [
+        "./DETR",
+        "./Debug"
+    ],
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.formatting.autopep8Path": "path_to_autopep8",
+    "editor.formatOnSave": true
+}
