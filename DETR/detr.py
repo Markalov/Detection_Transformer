@@ -60,8 +60,10 @@ class DETR(nn.Module):
         queries = self.query_embed.weight.unsqueeze(1).repeat(1, x.size(0), 1)
         output = self.transformer_decoder(queries, memory)
 
+        
         # Transpose output to [batch_size, num_queries, hidden_dim]
         output = output.permute(1, 0, 2)
+        
 
         # Apply heads to the transposed output
         logits = self.classification_head(output)
